@@ -1,22 +1,31 @@
-# Mission 4 Readme
+# Mission 4 - AI Insurance Consultant
 
-Replace me with an introduction to the project.
+This repository contains a full-stack web application for an AI-powered insurance advisor. The project is designed to help users explore insurance options through a conversational interface powered by Claude on the backend.
 
-## Installation
+## What This Project Does
 
-Replace me with the package manager you are using.
+Mission 4 combines a modern frontend experience with a backend service that processes insurance-related queries and returns intelligent responses. The app focuses on helping users understand common insurance products such as mechanical breakdown cover, comprehensive insurance, and third-party insurance.
 
-Explaining how to install the project.
+## Main Components
 
-```bash
-npm install
-npm start
-```
+- Frontend: a React and Vite application with a polished chat-based interface
+- Backend: an Express server that exposes insurance-related API endpoints
+- AI Integration: Anthropic Claude used to generate contextual insurance guidance
+- Container Support: Docker Compose is included for running the app in a containerized setup
 
-## More Details
+## Repository Structure
 
-Replace me with more details about the project.
+- mission4-backend/: backend service, API routes, controllers, and Claude integration
+- mission4-frontend/: user interface and client-side app logic
+- compose.yml: Docker Compose configuration for running the app
+- MISSION.md: assignment details and project context
 
-## Contributors
+## Key Notes
 
-Replace me with the contributors of the project and their GitHub profiles.
+- The frontend communicates with the backend through a dedicated API layer.
+- The backend relies on environment configuration for API access and service settings.
+- The project is structured as a team assignment and can be expanded with additional insurance scenarios and richer chat features.
+
+## Purpose
+
+This repository demonstrates a practical example of integrating AI into a web application for a domain-specific use case, with a clear separation between frontend, backend, and AI service logic.
